@@ -1,0 +1,27 @@
+### 📦 1. ดึงข้อมูลสินค้าทั้งหมด
+GET http://localhost:3000/products
+
+### ➕ 2. เพิ่มสินค้าใหม่เข้าไปในคลัง
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+  "ProductName": "หูฟังบลูทูธ Sony",
+  "Category": "IT",
+  "Price": 3500,
+  "StockQuantity": 10
+}
+
+### ✏️ 3. แก้ไขข้อมูลสินค้า (เปลี่ยนเลข 1 เป็น ID ที่ต้องการแก้)
+PUT http://localhost:3000/products/1
+Content-Type: application/json
+
+{
+  "ProductName": "เมาส์ไร้สาย Logitech (รุ่นอัปเกรด)",
+  "Category": "IT",
+  "Price": 650,
+  "StockQuantity": 5
+}
+
+### 🗑️ 4. ลบสินค้าออกจากคลัง (เปลี่ยนเลข 1 เป็น ID ที่ต้องการลบ)
+DELETE http://localhost:3000/products/1
